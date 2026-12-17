@@ -8,6 +8,18 @@ A team library of 71 agent skills from 14 GitHub projects. Choose a small set fo
 
 Open **index.html** locally for instant search, category filters and ready-to-copy commands. No server is needed.
 
+## Interactive 3D examples
+
+| [Flight Lab · Helicopter](examples/FlightLab.html) | [V8 · Four-stroke engine](examples/V8.html) |
+| --- | --- |
+| [![Flight Lab helicopter with clickable rotor labels](examples/FlightLab.jpg)](examples/FlightLab.html) | [![V8 simulator with pistons and cylinder readouts](examples/V8.jpg)](examples/V8.html) |
+| Open **Exploded view** to separate the rotor assembly. Change blade tilt in **Lift test** and watch the airflow. | Pick a cylinder, slow the crankshaft and use the cutaway controls to follow the four strokes. |
+| [Download FlightLab.html](https://github.com/Dhanushamsanathan/design-3d-animation-skills/raw/refs/heads/main/examples/FlightLab.html) | [Download V8.html](https://github.com/Dhanushamsanathan/design-3d-animation-skills/raw/refs/heads/main/examples/V8.html) |
+
+**Run offline.** Save either HTML file and open it in a desktop browser with WebGL 2 enabled. If GitHub shows source code, select **Download raw file**. Each demo runs on its own.
+
+Flight Lab is a custom classroom model with simplified lift and airflow. V8 is the original [Teardown](https://github.com/elvarofficial/teardown) example built from [v8-live](skills/teardown/sims/v8-live). [Third-party notices](examples/NOTICES.txt)
+
 ## Choose your starting set
 
 | Project | Install together | Add when needed |
