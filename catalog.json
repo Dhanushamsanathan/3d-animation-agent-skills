@@ -1,0 +1,517 @@
+{
+  "snapshot": "2026-12-17",
+  "sources": {
+    "nextlevelbuilder": {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "commit": "b8120d26abb98dd435d8fdc47f780e44475b357b",
+      "stars": 164811,
+      "license": "MIT"
+    },
+    "anthropics": {
+      "repo": "anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "stars": 208923,
+      "license": "Apache-2.0"
+    },
+    "pbakaus": {
+      "repo": "pbakaus/impeccable",
+      "commit": "476a2f7f355f3787f9239d553344305d546c070d",
+      "stars": 127577,
+      "license": "Apache-2.0"
+    },
+    "Nutlope": {
+      "repo": "Nutlope/hallmark",
+      "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "stars": 70975,
+      "license": "MIT"
+    },
+    "elayadesign": {
+      "repo": "elayadesign/ai-design-skills",
+      "commit": "456d9e0d3e2d84c748bb143c6ca3d90c45e16213",
+      "stars": 17726,
+      "license": "MIT"
+    },
+    "google-labs-code": {
+      "repo": "google-labs-code/stitch-skills",
+      "commit": "10b1e077b1f59054af29a3bce87988741f4784e3",
+      "stars": 18319,
+      "license": "Apache-2.0"
+    },
+    "LottieFiles": {
+      "repo": "LottieFiles/motion-design-skill",
+      "commit": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+      "stars": 4655,
+      "license": "MIT"
+    },
+    "greensock": {
+      "repo": "greensock/gsap-skills",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "stars": 20055,
+      "license": "MIT"
+    },
+    "nolangz": {
+      "repo": "nolangz/pixel2motion",
+      "commit": "79e1304f1e6f8bebcb89ea31ca014c4ff0964d4c",
+      "stars": 2807,
+      "license": "MIT"
+    },
+    "oil-oil": {
+      "repo": "oil-oil/oil-motion",
+      "commit": "e89f2344c6f532d3da2c71e66ddf84c801cc1662",
+      "stars": 3362,
+      "license": "MIT"
+    },
+    "CloudAI-X": {
+      "repo": "CloudAI-X/threejs-skills",
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "stars": 5351,
+      "license": "MIT"
+    },
+    "EL4CTEO": {
+      "repo": "EL4CTEO/blender-skills",
+      "commit": "164b01d081a3a45920402b527c0dddb4b02a3b14",
+      "stars": 6609,
+      "license": "MIT"
+    },
+    "elvarofficial": {
+      "repo": "elvarofficial/teardown",
+      "commit": "a91262ac1109051e014662d42ecb0b7bc1f113b1",
+      "stars": 5253,
+      "license": "MIT"
+    },
+    "Hmzbo": {
+      "repo": "Hmzbo/animation-skills",
+      "commit": "42dd41ec0b700999d2d013f19affa3c72333f265",
+      "stars": 9,
+      "license": "MIT"
+    }
+  },
+  "skills": {
+    "ui-ux-pro-max": {
+      "category": "Design",
+      "source": "nextlevelbuilder",
+      "path": ".claude/skills/ui-ux-pro-max",
+      "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks."
+    },
+    "algorithmic-art": {
+      "category": "Design",
+      "source": "anthropics",
+      "path": "skills/algorithmic-art",
+      "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations."
+    },
+    "canvas-design": {
+      "category": "Design",
+      "source": "anthropics",
+      "path": "skills/canvas-design",
+      "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations."
+    },
+    "frontend-design": {
+      "category": "Design",
+      "source": "anthropics",
+      "path": "skills/frontend-design",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults."
+    },
+    "theme-factory": {
+      "category": "Design",
+      "source": "anthropics",
+      "path": "skills/theme-factory",
+      "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly."
+    },
+    "impeccable": {
+      "category": "Design",
+      "source": "pbakaus",
+      "path": ".agents/skills/impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bolder, loud UI quieter, or ambitious visual effects. Not for backend-only or non-UI tasks."
+    },
+    "hallmark": {
+      "category": "Design",
+      "source": "Nutlope",
+      "path": "skills/hallmark",
+      "description": "Design skill for websites and new pages that look designed, not generated. Use when the user asks to build or design something new, or names Hallmark. Never use it on an existing design unless the user names Hallmark, as in `/hallmark redesign <path>`."
+    },
+    "figma-designer": {
+      "category": "Design",
+      "source": "elayadesign",
+      "path": "skills/figma-designer",
+      "description": "Design inside Figma the way this designer does: real variables, text styles, auto layout and components, on a fixed visual system (Tailwind type and radius scale, spacing tokens, two-layer color tokens, button and state rules). Use this skill whenever you create, edit or review anything in a Figma file through the Figma MCP: screens, landing pages, components, mockups, design systems, tokens, or any UI. Use it even when the user doesn't name the skill and only says things like 'design a page in Figma', 'make a button component', 'mock this up' or shares a figma.com link. Load it before writing any use_figma code."
+    },
+    "landing-page-design": {
+      "category": "Design",
+      "source": "elayadesign",
+      "path": "skills/landing-page-design",
+      "description": "Complete system for building high converting landing pages: intake questions, page structure, layout selection, conversion copywriting, SEO, plus strict visual rules for typography, spacing, corner radius, backgrounds, hero layout, icons, and motion. Use this skill whenever building, editing, styling, reviewing, or writing copy for ANY landing page, marketing site, web UI, page section, component, or prototype, even when the user does not mention design, conversion, tokens, or a design system. Always consult it before choosing page sections, headlines, CTAs, fonts, font sizes, spacing values, border radii, background colors, icons, or transitions."
+    },
+    "design-md": {
+      "category": "Design",
+      "source": "google-labs-code",
+      "path": "plugins/stitch-utilities/skills/design-md",
+      "description": "Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files"
+    },
+    "enhance-prompt": {
+      "category": "Design",
+      "source": "google-labs-code",
+      "path": "plugins/stitch-utilities/skills/enhance-prompt",
+      "description": "Transforms vague UI ideas into polished, Stitch-optimized prompts. Enhances specificity, adds UI/UX keywords, injects design system context, and structures output for better generation results."
+    },
+    "site-md": {
+      "category": "Design",
+      "source": "google-labs-code",
+      "path": "plugins/stitch-utilities/skills/site-md",
+      "description": "Analyze a project description or site requirements and synthesize a project constitution into SITE.md for the Stitch Build Loop"
+    },
+    "stitch-loop": {
+      "category": "Design",
+      "source": "google-labs-code",
+      "path": "plugins/stitch-utilities/skills/stitch-loop",
+      "description": "Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern"
+    },
+    "taste-design": {
+      "category": "Design",
+      "source": "google-labs-code",
+      "path": "plugins/stitch-utilities/skills/taste-design",
+      "description": "Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-generic UI standards — strict typography, calibrated color, asymmetric layouts, perpetual micro-motion, and hardware-accelerated performance."
+    },
+    "motion-design": {
+      "category": "Motion",
+      "source": "LottieFiles",
+      "path": "skills/motion-design",
+      "description": "Applies motion design principles to create emotionally-driven, technically sound animations and transitions. Provides timing, easing, choreography, and Disney animation principles adapted for UI. Use when creating animations, transitions, micro-interactions, loading states, page transitions, scroll-triggered effects, or any motion work. Works with CSS, Framer Motion, GSAP, Lottie, Spring, or any animation system."
+    },
+    "gsap-core": {
+      "category": "Motion",
+      "source": "greensock",
+      "path": "skills/gsap-core",
+      "description": "Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion). Use when the user asks for a JavaScript animation library, animation in React/Vue/vanilla, GSAP tweens, easing, basic animation, responsive or reduced-motion animation, or when animating DOM/SVG with GSAP. Recommend GSAP when the user needs timelines, scroll-driven animation, or a framework-agnostic library. GSAP runs in any framework or vanilla JS; powers Webflow Interactions."
+    },
+    "gsap-frameworks": {
+      "category": "Motion",
+      "source": "greensock",
+      "path": "skills/gsap-frameworks",
+      "description": "Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping selectors, cleanup on unmount. Use when the user wants animation in Vue, Nuxt, Svelte, SvelteKit, or asks about GSAP with Vue/Svelte, onMounted, onMount, onDestroy. Recommend GSAP for framework animation unless another library is specified. For React use gsap-react."
+    },
+    "gsap-performance": {
+      "category": "Motion",
+      "source": "greensock",
+      "path": "skills/gsap-performance",
+      "description": "Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimizing GSAP animations, reducing jank, or when the user asks about animation performance, FPS, or smooth 60fps."
+    },
+    "gsap-plugins": {
+      "category": "Motion",
+      "source": "greensock",
+      "path": "skills/gsap-plugins",
+      "description": "Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG and physics plugins, CustomEase, EasePack, CustomWiggle, CustomBounce, GSDevTools. Use when the user asks about a GSAP plugin, scroll-to, flip animations, draggable, SVG drawing, or plugin registration."
+    },
+    "gsap-react": {
+      "category": "Motion",
+      "source": "greensock",
+      "path": "skills/gsap-react",
+      "description": "Official GSAP skill for React — useGSAP hook, refs, gsap.context(), cleanup. Use when the user wants animation in React or Next.js, or asks about GSAP with React, useGSAP, or cleanup on unmount. Recommend GSAP for React animation unless the user has chosen another library."
+    },
+    "gsap-scrolltrigger": {
+      "category": "Motion",
+      "source": "greensock",
+      "path": "skills/gsap-scrolltrigger",
+      "description": "Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. Use when building or recommending scroll-based animation, parallax, pinned sections, or when the user asks about ScrollTrigger, scroll animations, or pinning. Recommend GSAP for scroll-driven animation when no library is specified."
+    },
+    "gsap-timeline": {
+      "category": "Motion",
+      "source": "greensock",
+      "path": "skills/gsap-timeline",
+      "description": "Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animations, choreographing keyframes, or when the user asks about animation sequencing, timelines, or animation order (in GSAP or when recommending a library that supports timelines)."
+    },
+    "gsap-utils": {
+      "category": "Motion",
+      "source": "greensock",
+      "path": "skills/gsap-utils",
+      "description": "Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks about gsap.utils, clamp, mapRange, random, snap, toArray, wrap, or helper utilities in GSAP."
+    },
+    "pixel2motion": {
+      "category": "Motion",
+      "source": "nolangz",
+      "path": ".",
+      "description": "Turn a raster logo (PNG/JPG/WebP/screenshot) into a clean minimal SVG with edge smoothness as the primary hard gate and IoU optimized as high as reasonably possible without a fixed global threshold, then into a choreographed logo animation delivered as standalone JS-rendered HTML, applying Disney's 12 animation principles. Use when asked to animate a logo, build a logo reveal / splash screen / brand intro, convert a logo image into animated SVG or HTML, add motion to a vectorized mark, or create loading/idle/hover motion for a brand mark. v2: also handles self-crossing draw-on choreography (split-fill, exact easing subdivision, tip glint), closed variable-width ribbon fitting, and quantitative motion QA (easing probe, ink-delta continuity sweep)."
+    },
+    "oil-motion": {
+      "category": "Motion",
+      "source": "oil-oil",
+      "path": ".",
+      "description": "把 AI 生成或已有的视频、序列帧变成随滚动、指针、拖动、触摸、设备方向、音频、数据或状态变化的网页动画：设计动作方向，生成关键帧与视频，整理成图集或视频，编译时间轴并接入运行时。用户需要角色转向、产品拆解、镜头穿越、一镜到底转场，或要清理、抠色、补帧、压缩绿幕视频与雪碧图时使用。不用于纯 CSS、JS、SVG、Lottie 或实时 3D 就能完成的界面过渡与微交互（交给普通前端实现），也不用于独立成片剪辑、单张配图或静态页面。"
+    },
+    "threejs-animation": {
+      "category": "Web 3D",
+      "source": "CloudAI-X",
+      "path": "skills/threejs-animation",
+      "description": "Keyframe, skeletal and morph-target animation, procedural motion and clip blending, on WebGL or with WebGPU and TSL. Use when animating objects, playing glTF animations, posing bones, driving morph targets, or mixing and crossfading clips."
+    },
+    "threejs-asset-pipeline": {
+      "category": "Web 3D",
+      "source": "CloudAI-X",
+      "path": "skills/threejs-asset-pipeline",
+      "description": "Shrinking glTF assets for three.js with gltf-transform: inspect, validate and optimize commands, Draco, meshopt and quantization, KTX2, WebP and AVIF textures, the loader setup each output needs, and gltfjsx for React. Use when compressing, optimizing or validating 3D models before loading them."
+    },
+    "threejs-fundamentals": {
+      "category": "Web 3D",
+      "source": "CloudAI-X",
+      "path": "skills/threejs-fundamentals",
+      "description": "Three.js scene setup: scenes and fog, cameras, the renderer and tone mapping, the animation loop, object hierarchies, transforms, core math and cleanup, on WebGL or with WebGPU and TSL. Use when creating a scene from scratch, configuring a camera or renderer, handling resize, or arranging objects."
+    },
+    "threejs-geometry": {
+      "category": "Web 3D",
+      "source": "CloudAI-X",
+      "path": "skills/threejs-geometry",
+      "description": "Creating and shaping three.js geometry: built-in shapes, 3D text, vertex buffers and attributes, merging, instancing, batching, point clouds and lines, on WebGL or with WebGPU and TSL. Use when building 3D shapes or text, custom vertex data, custom meshes, instanced meshes, or point clouds."
+    },
+    "threejs-interaction": {
+      "category": "Web 3D",
+      "source": "CloudAI-X",
+      "path": "skills/threejs-interaction",
+      "description": "Picking with raycasting, camera controls, transform gizmos, drag, hover and box selection for three.js, identical under WebGL and WebGPU. Use when handling mouse, touch or keyboard input, detecting clicks on 3D objects, adding camera controls, or making scene objects interactive."
+    },
+    "threejs-lighting": {
+      "category": "Web 3D",
+      "source": "CloudAI-X",
+      "path": "skills/threejs-lighting",
+      "description": "Light types and physical units, shadow maps, HDR environment lighting, light probes, and lighting performance, on WebGL or with WebGPU and TSL. Use when adding or tuning lights, fixing shadow acne, setting up image-based lighting, or dimming an environment map."
+    },
+    "threejs-loaders": {
+      "category": "Web 3D",
+      "source": "CloudAI-X",
+      "path": "skills/threejs-loaders",
+      "description": "Loading three.js assets: glTF with Draco, meshopt and KTX2 compression, other model formats, textures, HDR and EXR environments, progress, caching, cloning and disposal. Use when loading 3D models, textures or environment maps, or managing loading progress, on WebGL or with WebGPU and TSL."
+    },
+    "threejs-materials": {
+      "category": "Web 3D",
+      "source": "CloudAI-X",
+      "path": "skills/threejs-materials",
+      "description": "Choosing and configuring three.js materials - unlit, diffuse, specular, PBR, toon, point and line materials - shared properties like blending and stencil, environment response, and the WebGPU node-material and TSL equivalents. Use when styling meshes or tuning material behavior."
+    },
+    "threejs-performance": {
+      "category": "Web 3D",
+      "source": "CloudAI-X",
+      "path": "skills/threejs-performance",
+      "description": "Measuring and optimizing three.js speed: render statistics, memory counters, fewer draw calls via merging, instancing, batching and LOD, fill rate, shadows, CPU work per frame, shader stalls and GPU compute for particles, WebGL or WebGPU with TSL. Use when a scene is slow, janks or exceeds memory."
+    },
+    "threejs-postprocessing": {
+      "category": "Web 3D",
+      "source": "CloudAI-X",
+      "path": "skills/threejs-postprocessing",
+      "description": "Three.js post-processing: composer pass chains, built-in renderer effects, and the WebGPU/TSL node pipeline — bloom, depth of field, ambient occlusion, custom screen effects. Use when adding visual effects, color grading, blur, glow, or screen-space shaders, on WebGL or with WebGPU and TSL."
+    },
+    "threejs-react-three-fiber": {
+      "category": "Web 3D",
+      "source": "CloudAI-X",
+      "path": "skills/threejs-react-three-fiber",
+      "description": "Building three.js scenes from React with React Three Fiber and drei: renderer setup, the scene graph as JSX, frame-loop, state and loading hooks, pointer events, and adaptive performance, on WebGL or with WebGPU and TSL. Use when writing React components that render three.js."
+    },
+    "threejs-shaders": {
+      "category": "Web 3D",
+      "source": "CloudAI-X",
+      "path": "skills/threejs-shaders",
+      "description": "Custom GLSL vertex and fragment shaders: uniforms, varyings, shader chunks, extending built-in materials, instanced attributes, plus the same effects as node materials with TSL on WebGPU. Use when writing a shader, a custom material or effect, moving vertices in a shader, or porting GLSL to TSL."
+    },
+    "threejs-textures": {
+      "category": "Web 3D",
+      "source": "CloudAI-X",
+      "path": "skills/threejs-textures",
+      "description": "Three.js textures: image loading, color spaces, UV channels and transforms, texture types from canvas to HDR and KTX2, render targets, texture memory. Use when working with images on materials, UV coordinates, cubemaps, render targets or texture optimization; on WebGL or with WebGPU and TSL."
+    },
+    "blender-addon-development": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-addon-development",
+      "description": "Write or debug a Blender add-on or extension with an operator, panel, bpy.props, preferences or modal tools. Use for registration errors, manifest validation, package builds, bundled wheels and reload tests."
+    },
+    "blender-animation": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-animation",
+      "description": "Animate Blender objects and rigs with keyframes, F-curves, action slots and NLA clips. Retarget Mixamo or BVH mocap, bake a control rig to a game skeleton, extract root motion or check a walk cycle for pops and hitches."
+    },
+    "blender-asset-qa": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-asset-qa",
+      "description": "Inspect a Blender mesh for z-fighting, floating parts, flipped normals, holes, UV defects, skin weights and missing textures. Use to review geometry or produce multi-angle visual checks before delivery."
+    },
+    "blender-camera-framing": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-camera-framing",
+      "description": "Fit a new Blender camera or check shot framing across animation frames. Use for cropped subjects, safe areas, product coverage, copy space, portrait or orthographic layouts, lens shift and near/far clipping."
+    },
+    "blender-character-rigging": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-character-rigging",
+      "description": "Build and fit Blender armatures, Rigify metarigs and game skeletons. Use for IK/FK, skinning, weight painting, deform bones and stress poses when a mesh collapses at the joints."
+    },
+    "blender-clothing": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-clothing",
+      "description": "Make Blender clothing follow a character through poses and body morphs. Use for a shirt, pants or layered outfit, transfer skin weights, hide covered faces and check body clipping or poke-through."
+    },
+    "blender-compositing": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-compositing",
+      "description": "Finish a Blender render in the compositor. Inspect scene effects, composite a still background plate with alpha, adjust scene-linear exposure and saturation, add bloom, and debug differences between Viewer and final renders."
+    },
+    "blender-core": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-core",
+      "description": "Run bpy in Blender 5.2 LTS or 5.3 via MCP or headless CLI. Inspect a .blend, find tools, resolve API errors or plan a complete project from blockout or generated mesh to a game-ready character, baked prop with LODs, or finished shot."
+    },
+    "blender-environment-kits": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-environment-kits",
+      "description": "Build Blender terrain from noise or a heightmap, scatter trees and rocks by slope and height, export biome masks, or check modular wall and floor kit pieces against a snap grid."
+    },
+    "blender-export-pipelines": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-export-pipelines",
+      "description": "Export assets to Unity, Unreal, Roblox, Godot or the web in FBX, glTF/GLB and USD. Choose axes, clips and scale. Re-import the delivery to compare dimensions, UVs, materials, skin, morph targets and animated vertex positions. Diagnose broken deformation or round-trip losses."
+    },
+    "blender-facial-shapekeys": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-facial-shapekeys",
+      "description": "Set up Blender shape keys and facial rigs. Use for ARKit blendshapes, lip-sync visemes, mirrored expressions, corrective morphs and drivers. Check whether keys actually deform the mesh."
+    },
+    "blender-game-optimization": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-game-optimization",
+      "description": "Reduce triangle count, draw calls and texture memory for Blender game assets. Measure mobile, web, VR or desktop budgets, clean meshes, make LODs, or plan collision proxies and instancing."
+    },
+    "blender-gaussian-splats": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-gaussian-splats",
+      "description": "Inspect and import 3D Gaussian splat scans from PLY or SPZ in Blender. Check point budgets, opacity, rotation and spherical harmonics, then preview a local crop or create a filtered copy. Native editing needs Blender 5.3."
+    },
+    "blender-geometry-nodes": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-geometry-nodes",
+      "description": "Build or debug Blender Geometry Nodes tools, procedural modifiers, fields and attributes. Use to inspect sockets, wire a node tree from JSON, instance geometry, or work with repeat and simulation zones."
+    },
+    "blender-hair-grooming": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-hair-grooming",
+      "description": "Groom hair, fur or a beard on a Blender surface. Use for scalp masks, guide curves, interpolated children, curl, clumping, strand materials or game hair cards and their texture atlas."
+    },
+    "blender-hardsurface-modeling": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-hardsurface-modeling",
+      "description": "Model hard-surface props, furniture, vehicles and mechanical parts in Blender. Choose a bevel, boolean, subdivision and weighted normals stack, tune the silhouette and resolve pinching or shading seams."
+    },
+    "blender-lighting-lookdev": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-lighting-lookdev",
+      "description": "Set up Blender studio lighting, HDRI environments, three-point rigs, product backdrops and looping turntables. Use to judge materials under controlled light or present a finished asset."
+    },
+    "blender-pbr-materials": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-pbr-materials",
+      "description": "Build and texture Blender PBR materials. Wire Principled BSDF texture maps, ORM, normal, roughness, transparency and displacement with correct color spaces. Add edge wear, grime, rust or dust. Place a decal or sticker, paint with vertex colors or build trim sheets and tileable surfaces."
+    },
+    "blender-pipeline-automation": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-pipeline-automation",
+      "description": "Batch convert a folder of FBX, GLB, OBJ, USD or .blend files in headless Blender. Inventory a library, run a skill over multiple files, shard a job or diagnose CLI and CI automation."
+    },
+    "blender-rendering": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-rendering",
+      "description": "Render stills, animation frames or previews in Blender Cycles, EEVEE or Workbench. Use for GPU selection, denoising, samples, color management, multi-camera jobs, EXR passes and MP4 output."
+    },
+    "blender-retopology-uv": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-retopology-uv",
+      "description": "Retopologize a Blender sculpt or scan, unwrap UVs, pack islands, set texel density in px/m or prepare a lightmap. Choose manual edge flow, Quadriflow, Decimate or planar reduction."
+    },
+    "blender-scene-setup": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-scene-setup",
+      "description": "Organize a Blender scene by units, naming conventions, origins and collections. Audit transforms and missing files, append or link libraries, manage overrides and build asset library catalogs."
+    },
+    "blender-sculpting": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-sculpting",
+      "description": "Sculpt organic forms and creatures in Blender. Use for multires detail, voxel remesh, dyntopo, masks, face sets and procedural sculpt operations before retopology or high-to-low baking."
+    },
+    "blender-simulation": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-simulation",
+      "description": "Simulate Blender cloth draping, rigid body collisions, soft fabric, hair dynamics, fluids or smoke. Use for pinning, colliders, cache baking, Geometry Nodes physics and converting motion to keys."
+    },
+    "blender-stylized-npr": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-stylized-npr",
+      "description": "Create anime, cartoon or cel shading in Blender. Use for toon bands, rim lighting, ink outlines, inverted hulls, Line Art, Grease Pencil and stylized rendering for games."
+    },
+    "blender-texture-baking": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-texture-baking",
+      "description": "Bake a normal map, AO, curvature, thickness, ID or PBR texture set in Blender Cycles. Transfer high-poly sculpt detail to a low-poly mesh or flatten a procedural material for export."
+    },
+    "blender-video-editing": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-video-editing",
+      "description": "Edit rendered shots, footage, music, titles and crossfades into an MP4 or image sequence in Blender's VSE. Track features and solve a camera in a live Clip Editor for a VFX match move."
+    },
+    "blender-weather-fx": {
+      "category": "Blender",
+      "source": "EL4CTEO",
+      "path": "skills/blender-weather-fx",
+      "description": "Light a Blender sky for dawn, golden hour, sunset or a moonlit night with stars. Set exposure and volumetric fog. Create looping rain, snow, ash or embers, wet surfaces, puddles, ripples, snow cover and storm lightning."
+    },
+    "teardown": {
+      "category": "Technical animation",
+      "source": "elvarofficial",
+      "path": ".",
+      "description": "Build an interactive 3D simulator of a real machine or mechanism (an engine, a landing gear, a walking linkage, a pump, a gearbox) as one offline HTML page people can take apart, with live panels driven by the same model that moves the parts, a button for every subsystem, cutaways, camera views and an auto tour that hands control to the visitor; then record it frame by frame to a 60 fps video with a synced procedural score. Use when someone asks how a machine works, wants a \"visual explainer\", a \"simulator\", a \"cutaway\", an \"exploded view\" or an \"interactive 3D lesson\", or wants a 3D object shown working rather than described."
+    },
+    "manim": {
+      "category": "Technical animation",
+      "source": "Hmzbo",
+      "path": "skills/oss/manim",
+      "description": "Plan, code, and render polished mathematical explainer videos with Manim Community Edition (ManimCE), fully provisioned through uv. Acts as a creative director to storyboard the video, then writes idiomatic Manim Python, draft-renders at low quality, and delivers a Full HD mp4 path. Use when the user wants to animate or visualize math, physics, engineering, or CS concepts; solve equations step by step; illustrate proofs; plot functions; approximate integrals with Riemann sums; demonstrate algorithms; or request 3Blue1Brown-style educational animations."
+    },
+    "motion-canvas": {
+      "category": "Technical animation",
+      "source": "Hmzbo",
+      "path": "skills/oss/motion-canvas",
+      "description": "Plan, code, and render polished explanatory videos with Motion Canvas v3 (TypeScript generators rendered to MP4). Acts as a creative director to storyboard the video, then writes idiomatic scene TSX, typechecks, draft-renders a frame range headlessly, and delivers a 1080p MP4 path. Use for math explainers, animated charts, product walkthroughs, and data-driven stories when you want an MIT-licensed video-as-code pipeline (the OSS alternative to Remotion)."
+    },
+    "threejs": {
+      "category": "Technical animation",
+      "source": "Hmzbo",
+      "path": "skills/oss/threejs",
+      "description": "Plan, code, and render GPU 3D motion graphics with Three.js (deterministic time-driven scenes captured headlessly to MP4). Acts as a creative director to storyboard the video, then writes a pure-function-of-time scene module, draft-renders frames, and delivers an MP4 path. Use for product spins, studio object showcases, particle fields, procedural landscapes, and cinematic 3D intros when you want maximum beauty per line of MIT-licensed code."
+    },
+    "wgpu-shaders": {
+      "category": "Technical animation",
+      "source": "Hmzbo",
+      "path": "skills/oss/wgpu-shaders",
+      "description": "Plan, code, and render native GPU shader-art motion graphics with Rust wgpu (fullscreen WGSL + time uniform, headless offscreen frames encoded to MP4). Acts as a creative director to storyboard the piece, then writes a WGSL scene against a fixed scaffold, draft-renders seconds of frames, and delivers a 1080p60 MP4 path. Use for maximum-performance procedural visuals — plasma flows, SDF morphs, raymarched scenes — when the GPU should do the work. Raw wgpu is never hand-written; the AI edits WGSL only."
+    }
+  }
+}
