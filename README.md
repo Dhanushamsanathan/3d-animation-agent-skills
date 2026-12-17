@@ -1,8 +1,10 @@
 # Design & 3D animation skills
 
+![Nine-layer 3D camera lens separating into glass elements, aperture blades and precision rings before reassembly](assets/optics.gif)
+
 A team library of 71 agent skills from 14 GitHub projects. Choose a small set for the task. Each folder under [skills](skills/) contains an upstream SKILL.md plus its local resources and license notices.
 
-**[Browse the catalog](CATALOG.md)** · [Research and selection](SOURCES.md) · [Pinned revisions](catalog.json)
+**[Browse the catalog](CATALOG.md)** · [Top skills to add separately](TOP-SKILLS.md) · [Research and selection](SOURCES.md) · [Pinned revisions](catalog.json)
 
 Open **index.html** locally for instant search, category filters and ready-to-copy commands. No server is needed.
 
